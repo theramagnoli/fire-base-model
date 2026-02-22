@@ -4,13 +4,17 @@
     "main": "dist/index.js",
     "description": "A Firestore ORM",
     "author": "theramagnoli",
-    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/theramagnoli/fire-base-model.git"
+    },
     "keywords": [
         "firebase",
         "firestore",
         "orm",
         "model"
     ],
+    "license": "MIT",
     "peerDependencies": {
         "firebase": ">=10.0.0",
         "typescript": "^5"
