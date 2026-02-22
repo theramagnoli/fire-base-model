@@ -1,0 +1,38 @@
+{
+    "name": "fire-base-model",
+    "version": "0.1.0",
+    "main": "dist/index.js",
+    "description": "A Firestore ORM",
+    "author": "theramagnoli",
+    "license": "MIT",
+    "keywords": [
+        "firebase",
+        "firestore",
+        "orm",
+        "model"
+    ],
+    "peerDependencies": {
+        "firebase": ">=10.0.0",
+        "typescript": "^5"
+    },
+    "devDependencies": {
+        "@types/bun": "latest",
+        "firebase": "^12.9.0"
+    },
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "default": "./dist/index.js"
+        }
+    },
+    "files": [
+        "dist"
+    ],
+    "scripts": {
+        "clean": "rm -rf dist && rm -rf fire-base-model-*.tgz",
+        "build": " bun run build.ts",
+        "pack": "bun pm pack"
+    },
+    "type": "module",
+    "types": "dist/index.d.ts"
+}
